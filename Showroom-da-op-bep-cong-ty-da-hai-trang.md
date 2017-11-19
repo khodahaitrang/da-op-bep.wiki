@@ -3,7 +3,7 @@ Ngày nay việc sử dụng đá hoa cương trong các gia đình đã trở l
 Công ty đá hải trang là đơn vị hàng đầu tại hà nội trong lĩnh vực thiết kế và thi công đá hoa cương.
 Chúng tôi có đội ngũ thiết kế, thi công đá ốp lát, ốp bếp với chất liệu đá hoa cương tốt nhất hiện nay.
 ![Chất liệu đá hoa cương ốp bếp](http://khodadep.com/thu-vien/da-op-bep-hai-trang.jpg)
->> Xem các mẫu đá ốp bếp [http://khodadep.com/da-op-bep-granite-51.html](tại đây)
+>> Xem các mẫu đá ốp bếp [tại đây](http://khodadep.com/da-op-bep-granite-51.html)
 ## Thị trường đá ốp bếp tại hà nội
 Đá ốp bếp tại hà nội hiện nay có rất nhiều chủng loại với mầu sắc và mẫu mã phong phú đa dạng. Các sản phẩm đá ốp bếp trong nước cũng như các mẫu đá nhập khẩu có mầu sắc đẹp. Mỗi loại đá đều có công dụng và vẻ đẹp khác nhau
 
