@@ -26,6 +26,6 @@ Holine: **MR.HẢI: 0942 373 696 **
 
 Email: khodadephaitrang@gmail.com
 
-Website: [http://khodadep.com](khodadep.com)
+Website: [khodadep.com](http://khodadep.com)
 
 Hân Hạnh Được Phục Vụ Qúy Khách
