@@ -3,7 +3,7 @@ Ngày nay việc sử dụng đá hoa cương trong các gia đình đã trở l
 Công ty đá hải trang là đơn vị hàng đầu tại hà nội trong lĩnh vực thiết kế và thi công đá hoa cương.
 Chúng tôi có đội ngũ thiết kế, thi công đá ốp lát, ốp bếp với chất liệu đá hoa cương tốt nhất hiện nay.
 ![Chất liệu đá hoa cương ốp bếp](http://khodadep.com/thu-vien/da-op-bep-hai-trang.jpg)
-
+>> Xem các mẫu đá ốp bếp [http://khodadep.com/da-op-bep-granite-51.html](tại đây)
 ## Thị trường đá ốp bếp tại hà nội
 Đá ốp bếp tại hà nội hiện nay có rất nhiều chủng loại với mầu sắc và mẫu mã phong phú đa dạng. Các sản phẩm đá ốp bếp trong nước cũng như các mẫu đá nhập khẩu có mầu sắc đẹp. Mỗi loại đá đều có công dụng và vẻ đẹp khác nhau
 
@@ -12,6 +12,8 @@ Chất liệu đá hoa cương thường được sử dụng để làm bàn b�
 Dưới đây là một số mẫu đá hoa cương mà khác hàng hay lựa chọn làm bàn bếp
 
 ![đá hoa cương làm bàn bếp](http://khodadep.com/thu-vien/da-hoa-cuong-lam-ban-bep.jpg)
+
+>> Xem các mẫu đá hoa cương phù hợp ốp bàn bếp tại: [http://khodadep.com/da-hoa-cuong-cao-cap-40.html](http://khodadep.com/da-hoa-cuong-cao-cap-40.html)
 
 ## Các loại đá ốp bếp phổ biến nhất
 
@@ -22,6 +24,7 @@ Là loại đá sử dụng ốp bàn bếp nhiều nhất bởi nó phù hợp 
 **+ Đá Marble**
 
 Là đá cẩm thạch có độ cứng cũng như độ mài mòn không bằng đá Granite, thấm nước cao hơn, cần phải được chống thấm tốt, ghép nối đòi hỏi chính xác kỹ thuật cao, nhưng nó lại có mầu sắc, mẫu mã đẹp làm mê hoặc lòng người mà không thể cưỡng lại trước cái đẹp được, nên nhiều gia chủ bỏ qua vấn đề độ cứng, độ xước bề mặt chỉ chú trọng đến vấn đề thẩm mỹ và phối mầu nội thất là chủ yếu. trước đây đá marble ốp bàn bếp trong nước được sử dụng nhiều, nhưng ngày nay sử dụng rất ít bởi ít mẫu mã chủng loại và thị trường Đá Marble sản xuất trong nước đã bão hòa, bây giờ Đá Ốp Lát Bàn Bếp chủ yếu sử dụng Đá Marble Nhập Khẩu do có nhiều mẫu mã phong phú, đa dạng và đẹp hơn, một số mẫu Đá Marble ưa chuộng sử dụng như: Đá Trắng Ý, Đá Trắng Hy Lạp, Đá Trắng Vân Mây, Đá trắng Sứ, Đá Nâu Tây Ban Nha, Đá Vàng Sò, Đá Nâu Cà Phê, Đá Đen Tia Chớp, Đá Đen Ngân Hà, Đá Kem Marfil, Đá Vân Gỗ Ý, …
+
 
 **+ Đá Nhân Tạo**
 
