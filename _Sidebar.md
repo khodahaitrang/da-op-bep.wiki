@@ -1,2 +1,7 @@
-![Công ty đá ốp lát hải trang](http://khodadep.com/admin/img/slide/201411280406371bde14bdd1783d7dae116f6f46919031.jpg)
-CÔNG TY ĐÁ ỐP LÁT HẢI TRANG - CHUYÊN THI CÔNG CÁC CÔNG TRÌNH VỀ ĐÁ
+**CÔNG TY ĐÁ HẢI TRANG**
+Hotline: **0942 373 696**
+Mr. Hải: **0942 373 696**
+Mrs Trang: **0975 917 286**
+
+***
+CHUYÊN THIẾT KẾ THI CÔNG CÁC CÔNG TRÌNH VỀ ĐÁ TẠI HÀ NỘI
