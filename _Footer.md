@@ -28,4 +28,6 @@ Email: khodadephaitrang@gmail.com
 
 Website: [khodadep.com](http://khodadep.com)
 
+Facebook: [fb.com/daoplathaitrang](https://www.facebook.com/daoplathaitrang/)
+
 Hân Hạnh Được Phục Vụ Qúy Khách
